@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "titulo": "A farol",
+        "autor": "Virginia Woolf",
+        "ano": 1927
+    },
+    {
+        "id": 2,
+        "titulo": "O Pequeno Príncipe",
+        "autor": "Antoine de Saint-Exupéry",
+        "ano": 1943
+    },
+    {
+        "id": 3,
+        "titulo": "Harry Potter",
+        "autor": "J.K. Rowling",
+        "ano": 1997
+    },
+    {
+        "id": 4,
+        "titulo": "A casa dos espíritos",
+        "autor": "Isabel Allende",
+        "ano": 1982
+    },
+    {
+        "id": 5,
+        "titulo": "A Culpa é das Estrelas",
+        "autor": "John Green",
+        "ano": 2012
+    }
+]

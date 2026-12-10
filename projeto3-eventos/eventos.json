@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "nome": "Festa da escola",
+        "data": "2025-08-10"
+    },
+    {
+        "id": 2,
+        "nome": "Reunião",
+        "data": "2025-08-10"
+    },
+    {
+        "id": 3,
+        "nome": "Apresentação",
+        "data": "2025-09-15"
+    },
+    {
+        "id": 4,
+        "nome": "Campeonato",
+        "data": "2025-10-20"
+    }
+]
